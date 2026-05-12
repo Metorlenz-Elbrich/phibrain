@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir C:\\\\Projet\\\\Site du phi *)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm view *)",
+      "Bash(npm run *)"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "PhiBrain",
+  "short_name": "PhiBrain",
+  "description": "PhiBrain — Premium software studio for ambitious products.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#29abe2",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
